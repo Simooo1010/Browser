@@ -1,0 +1,89 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  height: 100vh;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+.toolbar {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.6rem;
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+.nav-controls button, #bookmarkBtn, #newTabBtn {
+  border: 1px solid #475569;
+  background: #334155;
+  color: #e2e8f0;
+  border-radius: 0.4rem;
+  padding: 0.45rem 0.7rem;
+  cursor: pointer;
+}
+.address-form input {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #475569;
+  border-radius: 0.4rem;
+  background: #0f172a;
+  color: #f8fafc;
+}
+.tabs {
+  display: flex;
+  gap: 0.3rem;
+  padding: 0.4rem;
+  overflow-x: auto;
+  background: #0b1220;
+  border-bottom: 1px solid #334155;
+}
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid #334155;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  background: #1e293b;
+}
+.tab.active { background: #2563eb; }
+.tab button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 0;
+}
+.sidepanel {
+  border-right: 1px solid #334155;
+  background: #111827;
+  padding: 0.8rem;
+  overflow: auto;
+}
+.sidepanel h2 { font-size: 0.9rem; margin: 0.8rem 0 0.4rem; }
+.sidepanel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sidepanel li {
+  padding: 0.35rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sidepanel li:hover { background: #1f2937; }
+.content-area { display: grid; grid-template-rows: auto 1fr; min-height: 0; }
+.status { padding: 0.4rem 0.8rem; border-bottom: 1px solid #334155; font-size: 0.85rem; }
+#viewer { width: 100%; height: 100%; border: none; background: #fff; }
