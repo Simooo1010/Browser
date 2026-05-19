@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browser</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <div class="nav-controls">
+        <button id="backBtn" title="Back">←</button>
+        <button id="forwardBtn" title="Forward">→</button>
+        <button id="reloadBtn" title="Reload">⟳</button>
+        <button id="homeBtn" title="Home">⌂</button>
+      </div>
+      <form id="addressForm" class="address-form">
+        <input id="addressBar" type="text" placeholder="Enter URL or search term" autocomplete="off" />
+      </form>
+      <button id="bookmarkBtn" title="Bookmark page">★</button>
+      <button id="newTabBtn" title="New tab">＋</button>
+    </header>
+
+    <section class="tabs" id="tabs"></section>
+
+    <main class="workspace">
+      <aside class="sidepanel">
+        <h2>Bookmarks</h2>
+        <ul id="bookmarks"></ul>
+        <h2>History</h2>
+        <ul id="history"></ul>
+      </aside>
+      <section class="content-area">
+        <div id="status" class="status">Ready</div>
+        <iframe id="viewer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" referrerpolicy="no-referrer"></iframe>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
